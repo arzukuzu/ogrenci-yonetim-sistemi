@@ -15,6 +15,6 @@ Bu proje, C++ programlama dilinin temel yapılarını, dinamik veri yönetimini 
 * **Hata Yönetimi:**  Kullanıcı girişlerini denetlemek adına kapsamlı mantıksal sorgular sisteme entegre edildi.
 
 ## Kurulum ve Çalıştırma:
-1.Sisteminizde bir C++ derleyicisi (Visual Studio, GCC vb.) olduğundan emin olun.
-2.main.cpp dosyasını derleyicinizde açın.
-3.Derleme işlemini yaparak oluşan çalıştırılabilir dosyayı başlatın.
+1. Sisteminizde bir C++ derleyicisi (Visual Studio, GCC vb.) olduğundan emin olun.
+2. main.cpp dosyasını derleyicinizde açın.
+3. Derleme işlemini yaparak oluşan çalıştırılabilir dosyayı başlatın.
